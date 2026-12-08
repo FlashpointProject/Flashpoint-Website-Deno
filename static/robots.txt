@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /datahub/index.php?*diff=
+Disallow: /datahub/index.php?*oldid=
+Disallow: /datahub/index.php?*action=
+Disallow: /datahub/index.php?title=Special:

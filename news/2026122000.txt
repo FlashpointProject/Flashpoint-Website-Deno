@@ -1,0 +1,40 @@
+# Flashpoint Infinity 14.2.0 - Robin
+
+It's recommended that you update to this version, in part because of network security updates that address the compromised eMudhra certificates from October and because some people have been getting SSL issues struggling with newer network certificates, but also certain precautionary security changes to our own software. 14.0.3 will continue to receive metadata updates but without software updates will start to struggle.
+
+This has been cooking on and off for just over a year now and brings a some features that have been common requests.  We're expecting you to find issues here and there given the scope of the changes, so don't be hesitant to open a post in <HELP>, or for more technical issues <LAUNCHER-ISSUES>. If you're an active curator then you'll also see big changes to metadata editing and improvements to the Curate page, which is too much to include here.
+
+We're also aware that it's been a long time since an Ultimate release, but there's plans to release something within the next few months. Existing Ultimate users will not have to redownload existing data.
+
+This release is unfortunately dropping Windows 8.1 support. We've held on as long as we can but we simply can't support it whilst keeping dependencies and security up to date. There might be a more detailed post on this after the new year.
+
+Full changelog, with minor changes and bug fixes: https://github.com/FlashpointProject/launcher/releases/tag/14.2.0
+- *Do not download the launcher from here* ^
+
+## Improved Metadata Updates
+
+Updates no longer stop you using the launcher, instead you can see their progress on a toast notification at the bottom of the screen. Searching and playing games will still work mid-update, but search results may be a little slower.
+
+You can enable automatic updates via the Config page, selecting between Never, Every Launch, Daily, Weekly, or Monthly.
+
+## Mass Downloading
+
+You can now download entire playlists and sets of search results in the background and it will download the newest game data, logo and screenshot associated with each game. Right clicking a Playlist or clicking Download Results in a search will show an estimated download size and confirming will add them to a download queue. **This queue will not persist across a restart**
+
+You can track progress either via a status message in the footer of the page, or by going to the Downloads tab. You can also set a rate limit here. By default it will download 4 games in parallel, and you can adjust this between 1 and 12 in the Advanced section of the Config page. Please note this will not download game files for legacy games, but it will still download their logo and screenshot.
+
+## Frontend Rewrite
+
+The majority of frontend code has been rewritten to more modern standards. In theory it should feel a little faster as well with less work being done on certain state changes. You won't see much difference in how things look or behave, but trust us, it makes it easier to prevent bugs sneaking in and to track down performance issues.
+
+Right click menus are now drawn by the Launcher itself, instead of your Operating System. This also means they can be styled by themes. *Most* themes should look good out the box but a few may need tweaks. This also keeps the UI consistent across all systems.
+
+Finally, the frontend now runs in an isolated browser context. This doesn't mean much to most people but it does mean the browser-side portion is no longer reliant on system APIs which is betting for security. Conveniently it also allow us to support...
+
+## Browser Mode
+
+Enabling Browser Mode in the Config page will open Flashpoint in your browser instead of an Electron window, then you can open a new page or exit Flashpoint from a tray icon instead. This can be swapped back at any time.
+
+This is mostly used during development to test small frontend changes, but maybe a few people will find a use for it that we don't have currently?
+
+Some Curate features as well as showing files in folders or changing the Flashpoint path are limited in Browser Mode.

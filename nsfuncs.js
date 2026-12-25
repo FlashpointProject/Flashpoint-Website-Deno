@@ -38,6 +38,7 @@ const discordMarked = new Marked().use({
 		Flash: 'Flash.png',
 		flashpoint: 'flashpoint.png',
 		futurewave: 'futurewave.png',
+		InternetExplorer: 'InternetExplorer.png',
 		K_Meleon: 'K_Meleon.png',
 		newgrounds: 'newgrounds.png',
 		Patrick: 'Patrick.png',

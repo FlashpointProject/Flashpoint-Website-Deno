@@ -1,0 +1,4 @@
+This only covers Discoverable servers, which doesn't include us, but worth knowing to how to opt out.
+
+If you opt-out after messages have been collected, they will still be used.
+https://fixupx.com/Pirat_Nation/status/2115146055310344363

@@ -1,0 +1,18 @@
+## :InternetExplorer: Browser Mode
+
+Enabling Browser Mode in the Config page will open Flashpoint in your browser instead of an Electron window, then you can open a new page or exit Flashpoint from a tray icon instead. This can be swapped back at any time.
+
+This is mostly used during development to test small frontend changes, but maybe a few people will find a use for it that we don't have currently?
+
+Some Curate features as well as showing files in folders or changing the Flashpoint path are limited in Browser Mode.
+
+**Update:**
+Just use the Update button in the bottom left of the Launcher.
+
+**Download:**
+https://flashpointarchive.org/downloads
+
+**Want to support the project?**
+Curate 📁 : https://flashpointarchive.org/datahub/Curation_Tutorial
+Donate 🪙 : https://opencollective.com/flashpointarchive
+Translate 📖 : https://crowdin.com/project/flashpoint-launcher

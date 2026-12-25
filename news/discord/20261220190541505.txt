@@ -1,0 +1,18 @@
+# :futurewave:  Flashpoint Infinity 14.2.0 - Robin
+
+@everyone It's recommended that you update to this version, in part because of network security updates that address the compromised eMudhra certificates from October and because some people have been getting SSL issues struggling with newer network certificates, but also certain precautionary security changes to our own software. 14.0.3 will continue to receive metadata updates but without software updates will start to struggle.
+
+This has been cooking on and off for just over a year now and brings a some features that have been common requests.  We're expecting you to find issues here and there given the scope of the changes, so don't be hesitant to open a post in <#1121703859291697162> , or for more technical issues <#1121788821713981440> . If you're an active curator then you'll also see big changes to metadata editing and improvements to the Curate page, which is too much to include here.
+
+We're also aware that it's been a long time since an Ultimate release, but there's plans to release something within the next few months. Existing users will not have to redownload existing data.
+
+This release is unfortunately dropping Windows 8.1 support. We've held on as long as we can but we simply can't support it whilst keeping dependencies and security up to date. There might be a more detailed post on this after the new year.
+
+Full changelog, with minor changes and bug fixes: https://github.com/FlashpointProject/launcher/releases/tag/14.2.0
+- *Don't download the launcher from here, not set up for the archive* ^
+
+## ⬇️ Improved Metadata Updates
+
+Updates no longer stop you using the launcher, instead you can see their progress on a toast notification at the bottom of the screen. Searching and playing games will still work mid-update, but search results may be a little slower.
+
+You can enable automatic updates via the Config page, selecting between Never, Every Launch, Daily, Weekly, or Monthly.

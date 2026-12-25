@@ -1,0 +1,15 @@
+# :flashpoint: Flashpoint Manager Update
+
+A rewrite of the Flashpoint Manager / Installer should now be live. It's recommended that you update now.
+
+The functionality hasn't changed very much, but it should be a lot nicer to look at, be a little bit faster, and handle certain situations better than the old manager. (Hopefully you won't be asked to move files out of Temp when installing a Launcher update anymore!)
+
+## Upcoming Flashpoint 14.2.0 
+
+This manager update is also in preparation for 14.2.0, which should go out to stable in a few days. This brings a bunch of new features, tweaks and bug fixes that've been piling up for the past year. If you want to try this now, then you can select the Development release channel from the settings menu of the manager. Be aware that you will not be able to return to stable until after 14.2.0 releases, so it's recommended to wait.
+
+This release should also fix the SSL issues some of you have been having downloading games, hopefully.
+
+**Windows 8.1 Users** - If you are on Win 8.1 then you will unfortunately no longer be supported and will have to stay on 14.0.3 and any new installations for Win 8.1 will need to use the zipped copy on the website. You will still be able to receive metadata updates for the foreseeable future but you will miss out on security updates and fixes, too many important parts of Flashpoint can't be updated whilst keeping support anymore.
+
+**If for some reason you are struggling to update, you can download the Manager itself from:** https://nexus-dev.flashpointarchive.org/repository/stable/core-manager.zip
